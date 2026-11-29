@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28 12:02 KST",
-  "updated_at_unix": 1795834976,
+  "updated_at": "2026-11-29 10:49 KST",
+  "updated_at_unix": 1795916966,
   "indicators": {
     "sp500": {
       "name": "S&P 500",
@@ -134,10 +134,10 @@
       "name": "달러인덱스 (DXY)",
       "unit": "",
       "source": "yfinance",
-      "value": 104.014,
+      "value": 104.035,
       "prev": 104.014,
-      "change_pct": 0.0,
-      "change_abs": 0.0,
+      "change_pct": 0.02,
+      "change_abs": 0.021,
       "history": [
         101.88,
         101.75,
@@ -158,7 +158,7 @@
         104.32,
         103.81,
         103.67,
-        104.014
+        104.01
       ],
       "ok": true
     },
@@ -254,7 +254,7 @@
         100.91,
         98.84,
         97.54,
-        95.295
+        95.3
       ],
       "ok": true
     },
@@ -386,11 +386,11 @@
       "name": "Put/Call Ratio",
       "unit": "",
       "source": "CBOE",
-      "value": 0.837,
+      "value": 0.836,
       "change_abs": 0,
       "change_pct": 0,
       "history": [],
-      "note": "SPY 4 expiry (put 531,370 / call 634,842)",
+      "note": "SPY 4 expiry (put 531,387 / call 635,494)",
       "ok": true
     }
   }
