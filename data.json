@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12 19:52 KST",
-  "updated_at_unix": 1797072722,
+  "updated_at": "2026-12-13 17:58 KST",
+  "updated_at_unix": 1797152315,
   "indicators": {
     "sp500": {
       "name": "S&P 500",
@@ -39,9 +39,9 @@
       "unit": "",
       "source": "yfinance",
       "value": 23587.96,
-      "prev": 23334.34,
+      "prev": 23334.3,
       "change_pct": 1.09,
-      "change_abs": 253.62,
+      "change_abs": 253.66,
       "history": [
         25136.27,
         24509.76,
@@ -231,9 +231,9 @@
       "unit": "",
       "source": "yfinance",
       "value": 87.594,
-      "prev": 86.09,
+      "prev": 86.089,
       "change_pct": 1.75,
-      "change_abs": 1.5038,
+      "change_abs": 1.5052,
       "history": [
         98.79,
         101.28,
