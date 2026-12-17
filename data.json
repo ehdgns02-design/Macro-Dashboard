@@ -1,17 +1,16 @@
 {
-  "updated_at": "2026-12-16 18:25 KST",
-  "updated_at_unix": 1797413103,
+  "updated_at": "2026-12-17 10:41 KST",
+  "updated_at_unix": 1797471662,
   "indicators": {
     "sp500": {
       "name": "S&P 500",
       "unit": "",
       "source": "yfinance",
-      "value": 6893.46,
+      "value": 6974.08,
       "prev": 6984.58,
-      "change_pct": -1.3,
-      "change_abs": -91.12,
+      "change_pct": -0.15,
+      "change_abs": -10.5,
       "history": [
-        7340.53,
         7323.63,
         7175.83,
         6910.39,
@@ -30,7 +29,8 @@
         7046.57,
         7066.17,
         6984.58,
-        NaN
+        6893.46,
+        6974.08
       ],
       "ok": true
     },
@@ -38,12 +38,11 @@
       "name": "NASDAQ",
       "unit": "",
       "source": "yfinance",
-      "value": 23106.428,
-      "prev": 23308.75,
-      "change_pct": -0.87,
-      "change_abs": -202.322,
+      "value": 23448.498,
+      "prev": 23106.428,
+      "change_pct": 1.48,
+      "change_abs": 342.07,
       "history": [
-        24328.381,
         24429.881,
         23879.199,
         22617.73,
@@ -62,7 +61,8 @@
         23334.34,
         23587.961,
         23308.75,
-        NaN
+        23106.43,
+        23448.498
       ],
       "ok": true
     },
@@ -70,12 +70,11 @@
       "name": "다우존스",
       "unit": "",
       "source": "yfinance",
-      "value": 47713.51,
-      "prev": 48499.55,
-      "change_pct": -1.62,
-      "change_abs": -786.04,
+      "value": 47916.42,
+      "prev": 48499.6,
+      "change_pct": -1.2,
+      "change_abs": -583.18,
       "history": [
-        50759.422,
         50198.172,
         49097.059,
         48147.328,
@@ -94,7 +93,8 @@
         49148.59,
         48993.879,
         48499.551,
-        NaN
+        47713.512,
+        47916.422
       ],
       "ok": true
     },
@@ -102,13 +102,11 @@
       "name": "미 10년물 금리",
       "unit": "%",
       "source": "yfinance",
-      "value": 4.839,
-      "prev": 4.859,
-      "change_pct": -0.41,
-      "change_abs": -0.02,
+      "value": 4.895,
+      "prev": 4.839,
+      "change_pct": 1.16,
+      "change_abs": 0.056,
       "history": [
-        5.121,
-        5.103,
         5.066,
         5.052,
         4.912,
@@ -126,7 +124,9 @@
         4.937,
         4.929,
         4.883,
-        4.859
+        4.859,
+        4.839,
+        4.895
       ],
       "ok": true
     },
@@ -134,12 +134,11 @@
       "name": "달러인덱스 (DXY)",
       "unit": "",
       "source": "yfinance",
-      "value": 106.262,
-      "prev": 105.721,
-      "change_pct": 0.51,
-      "change_abs": 0.541,
+      "value": 106.508,
+      "prev": 106.618,
+      "change_pct": -0.1,
+      "change_abs": -0.11,
       "history": [
-        103.49,
         103.86,
         103.9,
         103.81,
@@ -158,7 +157,8 @@
         105.67,
         105.51,
         105.92,
-        106.262
+        105.72,
+        106.508
       ],
       "ok": true
     },
@@ -166,10 +166,10 @@
       "name": "유가 (WTI)",
       "unit": "USD",
       "source": "yfinance",
-      "value": 76.43,
-      "prev": 76.08,
-      "change_pct": 0.46,
-      "change_abs": 0.35,
+      "value": 78.97,
+      "prev": 78.34,
+      "change_pct": 0.8,
+      "change_abs": 0.63,
       "history": [
         83.26,
         83.21,
@@ -190,7 +190,7 @@
         77.2,
         77.52,
         76.08,
-        76.43
+        78.97
       ],
       "ok": true
     },
@@ -198,12 +198,11 @@
       "name": "VIX 지수",
       "unit": "",
       "source": "yfinance",
-      "value": 24.3,
-      "prev": 25.4,
-      "change_pct": -4.33,
-      "change_abs": -1.1,
+      "value": 23.77,
+      "prev": 24.61,
+      "change_pct": -3.41,
+      "change_abs": -0.84,
       "history": [
-        24.56,
         28.44,
         35.89,
         26.62,
@@ -222,7 +221,8 @@
         26.23,
         23.25,
         24.61,
-        24.3
+        25.4,
+        23.77
       ],
       "ok": true
     },
@@ -230,13 +230,11 @@
       "name": "MOVE 지수",
       "unit": "",
       "source": "yfinance",
-      "value": 92.603,
-      "prev": 92.356,
-      "change_pct": 0.27,
-      "change_abs": 0.2466,
+      "value": 86.562,
+      "prev": 92.36,
+      "change_pct": -6.28,
+      "change_abs": -5.7977,
       "history": [
-        101.28,
-        101.88,
         98.15,
         96.04,
         106.31,
@@ -254,7 +252,9 @@
         88.74,
         86.09,
         87.59,
-        92.36
+        92.36,
+        92.6,
+        86.562
       ],
       "ok": true
     },
@@ -262,7 +262,7 @@
       "name": "공포탐욕지수 (CNN)",
       "unit": "",
       "source": "CNN",
-      "value": 22.1,
+      "value": 22.6,
       "rating": "extreme fear",
       "change_abs": 0.0,
       "change_pct": 0,
@@ -284,9 +284,9 @@
         24.5,
         27.8,
         25.8,
-        22.1,
-        22.1,
-        22.1
+        24.0,
+        22.6,
+        22.6
       ],
       "ok": true
     },
@@ -294,12 +294,11 @@
       "name": "하이일드 스프레드",
       "unit": "%p",
       "source": "FRED",
-      "value": 3.85,
-      "date": "2026-12-14",
-      "change_abs": 0.05,
-      "change_pct": 1.32,
+      "value": 3.91,
+      "date": "2026-12-15",
+      "change_abs": 0.06,
+      "change_pct": 1.56,
       "history": [
-        3.43,
         3.47,
         3.52,
         3.76,
@@ -318,7 +317,8 @@
         3.65,
         3.76,
         3.8,
-        3.85
+        3.85,
+        3.91
       ],
       "ok": true
     },
@@ -386,11 +386,11 @@
       "name": "Put/Call Ratio",
       "unit": "",
       "source": "CBOE",
-      "value": 0.778,
+      "value": 0.692,
       "change_abs": 0,
       "change_pct": 0,
       "history": [],
-      "note": "SPY 4 expiry (put 985,216 / call 1,266,930)",
+      "note": "SPY 4 expiry (put 875,936 / call 1,265,054)",
       "ok": true
     }
   }
