@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20 08:42 KST",
-  "updated_at_unix": 1797723745,
+  "updated_at": "2026-12-21 09:08 KST",
+  "updated_at_unix": 1797811682,
   "indicators": {
     "sp500": {
       "name": "S&P 500",
@@ -134,12 +134,11 @@
       "name": "달러인덱스 (DXY)",
       "unit": "",
       "source": "yfinance",
-      "value": 106.441,
+      "value": 106.338,
       "prev": 106.292,
-      "change_pct": 0.14,
-      "change_abs": 0.149,
+      "change_pct": 0.04,
+      "change_abs": 0.046,
       "history": [
-        103.81,
         104.32,
         103.81,
         103.67,
@@ -158,7 +157,8 @@
         105.72,
         106.62,
         106.05,
-        106.29
+        106.29,
+        106.338
       ],
       "ok": true
     },
@@ -166,12 +166,11 @@
       "name": "유가 (WTI)",
       "unit": "USD",
       "source": "yfinance",
-      "value": 80.69,
-      "prev": 80.91,
-      "change_pct": -0.27,
-      "change_abs": -0.22,
+      "value": 81.14,
+      "prev": 80.69,
+      "change_pct": 0.56,
+      "change_abs": 0.45,
       "history": [
-        83.98,
         80.17,
         82.05,
         83.68,
@@ -190,7 +189,8 @@
         76.08,
         78.34,
         81.51,
-        81.25
+        81.25,
+        81.14
       ],
       "ok": true
     },
