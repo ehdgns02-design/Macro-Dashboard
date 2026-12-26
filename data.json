@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 10:01 KST",
-  "updated_at_unix": 1798160500,
+  "updated_at": "2026-12-26 09:51 KST",
+  "updated_at_unix": 1798246269,
   "indicators": {
     "sp500": {
       "name": "S&P 500",
@@ -71,9 +71,9 @@
       "unit": "",
       "source": "yfinance",
       "value": 50539.15,
-      "prev": 50106.46,
+      "prev": 50106.5,
       "change_pct": 0.86,
-      "change_abs": 432.69,
+      "change_abs": 432.65,
       "history": [
         50774.941,
         50823.73,
@@ -158,7 +158,7 @@
         106.16,
         106.11,
         106.37,
-        106.064
+        106.06
       ],
       "ok": true
     },
@@ -199,9 +199,9 @@
       "unit": "",
       "source": "yfinance",
       "value": 14.82,
-      "prev": 15.68,
-      "change_pct": -5.48,
-      "change_abs": -0.86,
+      "prev": 14.82,
+      "change_pct": 0.0,
+      "change_abs": 0.0,
       "history": [
         23.81,
         21.96,
@@ -231,9 +231,9 @@
       "unit": "",
       "source": "yfinance",
       "value": 82.733,
-      "prev": 86.89,
-      "change_pct": -4.78,
-      "change_abs": -4.1569,
+      "prev": 85.047,
+      "change_pct": -2.72,
+      "change_abs": -2.3136,
       "history": [
         95.3,
         94.37,
@@ -254,7 +254,7 @@
         86.93,
         86.89,
         85.05,
-        82.733
+        82.73
       ],
       "ok": true
     },
